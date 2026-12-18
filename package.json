@@ -1,0 +1,23 @@
+{
+  "name": "anojan-dynamic-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack dynamic engineering portfolio and CMS admin dashboard for Anojan Rasalingam",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:portfolio": "npm run dev --workspace=@anojan/portfolio",
+    "dev:admin": "npm run dev --workspace=@anojan/admin",
+    "build": "npm run build:portfolio && npm run build:admin",
+    "build:portfolio": "npm run build --workspace=@anojan/portfolio",
+    "build:admin": "npm run build --workspace=@anojan/admin",
+    "typecheck": "npm run typecheck --workspace=@anojan/shared && npm run typecheck --workspace=@anojan/portfolio && npm run typecheck --workspace=@anojan/admin",
+    "lint": "npm run lint --workspace=@anojan/portfolio && npm run lint --workspace=@anojan/admin",
+    "test": "npm run test --workspace=@anojan/shared && npm run test --workspace=@anojan/portfolio && npm run test --workspace=@anojan/admin"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

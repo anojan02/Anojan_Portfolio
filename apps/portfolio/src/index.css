@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #eef2f7;
+  --bg-glass: rgba(255, 255, 255, 0.82);
+  --text-primary: #0f172a;
+  --text-dim: #475569;
+  --border-subtle: rgba(13, 130, 255, 0.22);
+  --accent-blue: #0d82ff;
+  --accent-cyan: #0284c7;
+}
+
+.dark {
+  --bg-primary: #020409;
+  --bg-secondary: #060c14;
+  --bg-glass: rgba(6, 16, 32, 0.72);
+  --text-primary: #e8f0fe;
+  --text-dim: #7a93b8;
+  --border-subtle: rgba(13, 130, 255, 0.18);
+  --accent-blue: #0d82ff;
+  --accent-cyan: #00d4ff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+  line-height: 1.7;
+  overflow-x: hidden;
+  margin: 0;
+}
+
+.font-display {
+  font-family: 'Orbitron', sans-serif;
+}
+
+.font-mono-tech {
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.circuit-grid-bg {
+  background-image:
+    linear-gradient(rgba(13, 130, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(13, 130, 255, 0.04) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+.glass-panel {
+  background: var(--bg-glass);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(12px);
+}
